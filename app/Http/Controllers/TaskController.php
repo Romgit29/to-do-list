@@ -59,7 +59,7 @@ class TaskController extends Controller
         ),
         responses: [
             new OA\Response(
-                response: 200,
+                response: 201,
                 description: 'Успешный ответ',
                 content: new OA\JsonContent(ref: '#/components/schemas/TaskResource')
             )
